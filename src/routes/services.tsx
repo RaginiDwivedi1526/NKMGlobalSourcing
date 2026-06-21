@@ -134,18 +134,19 @@ function Services() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
             {services.map((s) => (
               <div key={s.title} className="bg-white border border-gray-200 flex flex-col group overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative rounded-sm">
-                <div className="p-6 pb-8 flex-grow flex flex-col relative z-10 bg-white">
-                  <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-gold/30 bg-gold/5 text-gold group-hover:scale-110 transition-transform duration-300">
+                {/* Top Image Banner */}
+                <div className="h-40 w-full relative overflow-hidden shrink-0 bg-gray-100">
+                  <img src={s.img} alt={s.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                </div>
+                
+                <div className="p-6 flex-grow flex flex-col relative z-10 bg-white">
+                  <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-lg border border-gold/30 bg-gold/5 text-gold group-hover:-translate-y-1 transition-transform duration-300 shadow-sm">
                     <s.icon className="h-6 w-6 stroke-[1.5]" />
                   </div>
                   <h3 className="text-[0.75rem] font-extrabold text-navy tracking-wide leading-tight mb-3 uppercase">{s.title}</h3>
                   <p className="text-[0.65rem] text-muted-foreground leading-relaxed font-medium">
                     {s.text}
                   </p>
-                </div>
-                {/* Bottom Image Strip */}
-                <div className="h-[80px] w-full mt-auto relative overflow-hidden shrink-0 bg-gray-100">
-                  <img src={s.img} alt={s.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 </div>
               </div>
             ))}

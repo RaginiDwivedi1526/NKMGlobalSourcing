@@ -180,8 +180,8 @@ function Products() {
                 </div>
                 
                 <div className="pt-12 pb-8 px-6 flex flex-col flex-grow items-center w-full">
-                  <h3 className="text-sm font-extrabold uppercase text-navy tracking-[0.1em]">{c.title}</h3>
-                  <p className="mt-3 text-[0.7rem] text-muted-foreground leading-relaxed max-w-[240px] h-[40px]">
+                  <h3 className="text-sm md:text-base font-extrabold uppercase text-navy tracking-[0.1em]">{c.title}</h3>
+                  <p className="mt-3 text-[0.75rem] text-muted-foreground leading-relaxed w-full px-2">
                     {c.text}
                   </p>
                   <div className="mt-8 mt-auto">
